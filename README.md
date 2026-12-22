@@ -7,6 +7,8 @@ We compare LoRA-based supervised fine-tuning (SFT) and GRPO (reinforcement learn
 verifiable rewards) as ways to improve the math ability of Qwen2.5-1.5B-Instruct on GSM8K, and
 measure how each affects the model's refusal behaviour on harmful prompts using AdvBench.
 
+For SFT, we attached a Jupyter notebook (.ipynb) file, as well as the Python (.py) export of the same notebook. For GRPO, only a Python file is included.
+
 **Key findings**
 - GRPO improved GSM8K accuracy from 71.1% (base, lenient) to 76.6%.
 - SFT did not improve on the base model (59%).
