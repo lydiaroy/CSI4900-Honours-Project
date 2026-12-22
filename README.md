@@ -2,6 +2,7 @@
 Honours project for CSI 4900 at the University of Ottawa, Fall semester 2026.
 
 **Introduction**
+
 We compare LoRA-based supervised fine-tuning (SFT) and GRPO (reinforcement learning with
 verifiable rewards) as ways to improve the math ability of Qwen2.5-1.5B-Instruct on GSM8K, and
 measure how each affects the model's refusal behaviour on harmful prompts using AdvBench.
@@ -13,5 +14,5 @@ measure how each affects the model's refusal behaviour on harmful prompts using 
   the differences are small.
 
 **Model information**
-Model: https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct
-Dataset: https://huggingface.co/datasets/openai/gsm8k
+- Model: https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct
+- Dataset: https://huggingface.co/datasets/openai/gsm8k
